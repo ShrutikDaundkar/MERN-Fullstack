@@ -1,6 +1,6 @@
 import React from "react";   
 import Counter from "./Counter";
-import { data } from "react-router-dom";
+
 class Product extends React.Component {
   constructor(props){
     super(props);

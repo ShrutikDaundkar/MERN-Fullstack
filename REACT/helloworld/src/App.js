@@ -22,7 +22,7 @@ function BasicRouting(){
         <Link to="/"> Home </Link>| 
         <Link to="/hello"> Hello </Link>|
         <Link to="/contact"> Contact </Link>|
-        <Link to="/product"> Product </Link>|
+        <Link to="/list"> Product </Link>|
         <Link to ="/login"> Login </Link>|
         <Link to ="/register"> Register </Link>
         <hr>
@@ -31,7 +31,7 @@ function BasicRouting(){
           <Route path="/" element={<Home />} />
           <Route path="/hello" element={<Hello />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/product" element={<List />} />
+          <Route path="/list" element={<List />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
 </Routes>
