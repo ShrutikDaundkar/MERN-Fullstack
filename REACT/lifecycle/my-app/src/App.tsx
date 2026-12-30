@@ -1,6 +1,7 @@
 import Counter from "./components/Counter";
 import Student from "./components/Student";
 import StudentDashboard from "./components/StudentDashboard";
+import Timer from "./components/TImer";
 
 function App(){
   return(
@@ -8,7 +9,8 @@ function App(){
       <h1> MY First react app</h1>
       {/* <Counter/>
       <Student name ="Shrutik"/> */}
-      <StudentDashboard />
+      {/* <StudentDashboard /> */}
+      <Timer />
 
     </div>
 
